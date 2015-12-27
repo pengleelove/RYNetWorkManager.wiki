@@ -1,1 +1,5 @@
-Welcome to the RYNetWorkManager wiki!
+#  RYNetWorkManager
+###  1.0.0 版本 ，使用偏好设置类进行类型判断
+********
+
+默认连接的远程地址是百度地址，工程检测网络只需要一句话即可监听网络的回调处理，同时也增加了block方法
